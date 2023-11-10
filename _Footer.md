@@ -1,2 +1,2 @@
 ## primo test di wiki
-[page 2](Titolone 2)
+[page 2](titolone 2)
